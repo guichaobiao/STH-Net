@@ -7,8 +7,7 @@
 ## 📄 Paper Information
 
 - **Title**: STH-Net: Direction-Aware Triangular Representation for Unambiguous Hair Structure Analysis in Trichoscopy
-- **Authors**: Chenquan Gong, Yiping Su, Su Ruan, Haigen Hu, Xiaoqin Zhang
-- **Venue**: Under review at Pattern Recognition
+
 
 ## 🎯 Key Contributions
 
@@ -26,7 +25,7 @@ Our method demonstrates competitive performance compared to existing approaches:
 - Good agreement between predicted trichoscopic indices and expert measurements.
 - Efficient inference for quantitative trichoscopic analysis.
 
-*Detailed quantitative results will be disclosed upon paper publication.*
+
 
 ## 🔧 Code Availability
 
@@ -38,16 +37,6 @@ This repository currently contains:
 - Training and evaluation framework
 - Basic documentation
 
-### Upon Paper Acceptance
-
-We will release:
-
-- ✅ Complete training code with detailed configurations
-- ✅ Comprehensive documentation
-- ✅ Data preprocessing scripts
-- ✅ Evaluation protocols
-- ✅ Visualization tools
-- ✅ Triangle-based annotations for FDU_HairFollicleDataset and Hair Follicle_indi
 
 The clinical Long-Hair Dataset can be made available upon reasonable request to the corresponding author, subject to institutional review and approval.
 
@@ -98,14 +87,7 @@ python demo_inference.py --image path/to/image.jpg --checkpoint path/to/model.pt
 ## 📅 Timeline
 
 - **Code and Annotation Release**: Upon paper acceptance
-- **Updates**: Please check back regularly or watch this repository
 
-## 📧 Contact
-
-For questions regarding this work:
-
-- **Corresponding Author**: Haigen Hu (hghu@zjut.edu.cn)
-- **Issues**: Please use GitHub Issues after full release
 
 ## 📝 Citation
 
@@ -115,10 +97,4 @@ Full citation information will be updated upon publication.
 
 This code will be released under the MIT License upon paper acceptance.
 
-## ⭐ Star This Repository
 
-If you're interested in this work, please consider starring this repository to stay updated on the release!
-
----
-
-**Note for Reviewers**: If you are reviewing our paper and need access to any additional code or resources, please contact us through the paper submission system.
