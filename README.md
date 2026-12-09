@@ -1,28 +1,30 @@
+# STH-Net
+
 > **Status**: This repository contains code for our paper currently under review.
-> 
-> **Full code and documentation will be released upon paper acceptance.**
+>
+> **Full code, documentation, and publicly shareable dataset annotations will be released upon paper acceptance.**
 
 ## 📄 Paper Information
 
-- **Title**: [Paper Title - will be disclosed upon publication]
-- **Authors**: [Anonymous for review]
-- **Venue**: Submitted to []
-- **arXiv**: [Link will be added if/when available]
-
+- **Title**: STH-Net: Direction-Aware Triangular Representation for Unambiguous Hair Structure Analysis in Trichoscopy
+- **Authors**: Chenquan Gong, Yiping Su, Su Ruan, Haigen Hu, Xiaoqin Zhang
+- **Venue**: Under review at Pattern Recognition
 
 ## 🎯 Key Contributions
 
-- A specialized detector for triangular structures in medical images
-- Modular architecture enabling comprehensive ablation studies
-- Support for multiple modern backbone networks (ResNet, ConvNeXt, EfficientNet, etc.)
-- Extensive experimental validation on real clinical data
+- A triangular hair representation that jointly encodes follicular opening location, shaft width, and growth direction, resolving the 180° directional ambiguity of rotated bounding boxes.
+- A unified detection framework incorporating Hierarchical Hair Triangle Fusion (HHTF) and Kanizsa Triangle Perception Module (KTPM).
+- Support for multiple modern backbone networks (ResNet, ConvNeXt, EfficientNet, etc.).
+- Extensive experimental validation on three trichoscopic datasets.
 
 ## 📊 Results Summary
 
-Our method achieves competitive performance compared to existing approaches:
-- Improved detection accuracy on complex trichoscopy images
-- Robust to various imaging conditions
-- Efficient inference suitable for clinical deployment
+Our method demonstrates competitive performance compared to existing approaches:
+
+- Improved hair structure detection and geometric parameter estimation.
+- Cross-dataset transferability across different hair appearances and imaging conditions.
+- Good agreement between predicted trichoscopic indices and expert measurements.
+- Efficient inference for quantitative trichoscopic analysis.
 
 *Detailed quantitative results will be disclosed upon paper publication.*
 
@@ -31,6 +33,7 @@ Our method achieves competitive performance compared to existing approaches:
 ### Current Status
 
 This repository currently contains:
+
 - Core model architecture
 - Training and evaluation framework
 - Basic documentation
@@ -38,15 +41,20 @@ This repository currently contains:
 ### Upon Paper Acceptance
 
 We will release:
+
 - ✅ Complete training code with detailed configurations
-- ✅ Comprehensive documentation and tutorials
+- ✅ Comprehensive documentation
 - ✅ Data preprocessing scripts
 - ✅ Evaluation protocols
 - ✅ Visualization tools
+- ✅ Triangle-based annotations for FDU_HairFollicleDataset and Hair Follicle_indi
+
+The clinical Long-Hair Dataset can be made available upon reasonable request to the corresponding author, subject to institutional review and approval.
 
 ## 🚀 Quick Preview
 
 **Model Architecture Overview:**
+
 ```python
 from model import HairTriangleDetector
 
@@ -60,10 +68,12 @@ model = HairTriangleDetector(
 
 ## 📦 Dependencies
 
+The experimental environment used in our paper:
+
 ```
-Python >= 3.8
-PyTorch >= 1.12.0
-torchvision >= 0.13.0
+Python 3.9.18
+PyTorch 2.7.1+cu118
+CUDA 11.8
 ```
 
 *Full requirements will be provided in `requirements.txt` upon code release.*
@@ -71,49 +81,35 @@ torchvision >= 0.13.0
 ## 📖 How to Use (Preview)
 
 ### Installation
-```bash
-# Clone this repository
-git clone https://github.com/guichaobiao/triangle-detection-KE.git
-cd 
 
-# Full installation instructions will be provided upon release
-```
-### Training
 ```bash
-
+git clone https://github.com/guichaobiao/STH-Net.git
+cd STH-Net
 ```
+
+*Full installation and training instructions will be provided upon release.*
 
 ### Inference
+
 ```bash
 python demo_inference.py --image path/to/image.jpg --checkpoint path/to/model.pth
 ```
 
 ## 📅 Timeline
 
-- **Submission**: [Month Year]
-- **Expected Code Release**: Upon paper acceptance
+- **Code and Annotation Release**: Upon paper acceptance
 - **Updates**: Please check back regularly or watch this repository
 
 ## 📧 Contact
 
 For questions regarding this work:
+
+- **Corresponding Author**: Haigen Hu (hghu@zjut.edu.cn)
 - **Issues**: Please use GitHub Issues after full release
 
 ## 📝 Citation
 
-If you find this work useful, please cite our paper:
-
-```bibtex
-@article{anonymous2026triangle,
-  title={STH-Net: Kanizsa-Inspired Semantic Triangles for Unified
-Trichoscopy Quantification},
-  author={},
-  journal={},
-  year={}
-}
-```
-
-*Full citation information will be updated upon publication.*
+Full citation information will be updated upon publication.
 
 ## 🔒 License
 
@@ -126,5 +122,3 @@ If you're interested in this work, please consider starring this repository to s
 ---
 
 **Note for Reviewers**: If you are reviewing our paper and need access to any additional code or resources, please contact us through the paper submission system.
-
-**Last Updated**: 2026-01-01
